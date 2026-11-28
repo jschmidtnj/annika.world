@@ -183,7 +183,7 @@ series:
       2026-ongoing. 
 
       Chengdu, Zhangjiajie, and Chongqing, China.
-    caption: i dont understand where this caption at
+    caption: China
     column: 1
     inPortfolio: true
     images:

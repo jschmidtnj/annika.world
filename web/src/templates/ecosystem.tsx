@@ -104,6 +104,7 @@ const EcosystemTemplate: React.FC<PageProps<EcosystemTemplateData, PageContext>>
       <ImageGrid
         images={images}
         metadata={metadata}
+        layout="rows"
         onImageClick={handleImageClick}
       />
 

@@ -104,6 +104,7 @@ const YearTemplate: React.FC<PageProps<SeriesTemplateData, PageContext>> = (prop
       <ImageGrid
         images={images}
         metadata={metadata}
+        layout="rows"
         onImageClick={handleImageClick}
       />
 
