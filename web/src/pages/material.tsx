@@ -7,6 +7,7 @@ import ImageGrid, { ImageMetadata } from "../components/ImageGrid";
 interface MaterialData {
   markdownRemark: {
     frontmatter: {
+      aspectRatio?: number;
       images: ({
         image: ImageDataLike;
       } & ImageMetadata)[];
@@ -34,7 +35,11 @@ const MaterialPage: React.FC<PageProps<MaterialData>> = (props) => {
   );
   return (
     <Layout>
-      <ImageGrid images={images} metadata={metadata} />
+      <ImageGrid
+        images={images}
+        metadata={metadata}
+        aspectRatio={props.data.markdownRemark.frontmatter.aspectRatio}
+      />
     </Layout>
   );
 };
@@ -45,6 +50,7 @@ export const pageQuery = graphql`
   query {
     markdownRemark(fileAbsolutePath: { regex: "/.*/content/pages/material.md$/" }) {
       frontmatter {
+        aspectRatio
         images {
           image {
             childImageSharp {

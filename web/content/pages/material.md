@@ -1,4 +1,5 @@
 ---
+aspectRatio: 1
 images:
   - showCaption: true
     year: 2020

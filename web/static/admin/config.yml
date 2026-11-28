@@ -50,6 +50,15 @@ collections:
         name: "material"
         file: "web/content/pages/material.md"
         fields:
+          - name: aspectRatio
+            label: Uniform Tile Aspect Ratio (0 = natural, 1 = square)
+            widget: number
+            value_type: float
+            min: 0
+            max: 5
+            step: 0.1
+            default: 0
+            required: false
           - name: images
             label: Images
             widget: list

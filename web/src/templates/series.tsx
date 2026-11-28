@@ -104,6 +104,7 @@ const SeriesTemplate: React.FC<PageProps<SeriesTemplateData, PageContext>> = (pr
       <ImageGrid
         images={images}
         metadata={metadata}
+        layout="rows"
         onImageClick={handleImageClick}
       />
 
