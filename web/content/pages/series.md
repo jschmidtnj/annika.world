@@ -184,14 +184,14 @@ series:
 
       Chengdu, Zhangjiajie, and Chongqing, China.
     caption: China
-    column: 1
+    column: 3
     inPortfolio: true
     images:
       - isThumbnail: false
         column: 1
         image: ../assets/img_3397.jpg
       - isThumbnail: false
-        column: 1
+        column: 2
         image: ../assets/img_8888.jpg
       - isThumbnail: true
         column: 1
