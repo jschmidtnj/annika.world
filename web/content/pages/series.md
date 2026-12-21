@@ -187,12 +187,24 @@ series:
     column: 1
     inPortfolio: true
     images:
-      - image: ../assets/burntbrick_2020.jpg
-        isThumbnail: true
+      - isThumbnail: false
         column: 1
-      - image: ../assets/feb_2025_img3.jpg
-        isThumbnail: false
-        column: 2
+        image: ../assets/img_3397.jpg
+      - isThumbnail: false
+        column: 1
+        image: ../assets/img_8888.jpg
+      - isThumbnail: true
+        column: 1
+        image: ../assets/img_8688.jpg
+      - isThumbnail: false
+        column: 1
+        image: ../assets/img_8552.jpg
+      - isThumbnail: false
+        column: 1
+        image: ../assets/img_8923.jpg
+      - isThumbnail: false
+        column: 1
+        image: ../assets/img_4609.jpg
   - inPortfolio: false
     column: 2
     title: Alentejo
