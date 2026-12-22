@@ -2,8 +2,8 @@
 years:
   - year: 2026
     date: 2026-01-01
-    description: "A collection of works completed in 2026."
-    caption: "Year Series 2026"
+    description: A collection of works completed in 2026.
+    caption: Year Series 2026
     column: 1
     images:
       - image: ../assets/car.jpg
@@ -40,16 +40,18 @@ years:
       - image: ../assets/feb_2025_img1.jpg
         column: 2
   - year: 2023
-    description: "A collection of works completed in 2023."
+    description: A collection of works completed in 2023.
     images:
       - image: ../assets/burntbrick_2020.jpg
         column: 1
       - image: ../assets/feb_2025_img3.jpg
         column: 2
 projects:
-  - title: "future visions"
-    description: "Speculative landscapes of the future."
-    caption: "Digital renders and large format prints"
+  - title: Image Series
+    description: Digital and analog photography, alternative process photography,
+      and digital manipulations, navigable by series.
+    caption: "Digital and analog photography, alternative process photography, and
+      digital manipulations, navigable by series. "
     column: 3
     images:
       - image: ../assets/car.jpg
