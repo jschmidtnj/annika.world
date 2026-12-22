@@ -104,7 +104,7 @@ export default ArtNewPage;
 export const pageQuery = graphql`
   query {
     waterBackground: file(
-      absolutePath: { regex: "/.*/content/assets/water_background.png$/" }
+      absolutePath: { regex: "/.*/content/assets/water_background.jpg$/" }
     ) {
       childImageSharp {
         gatsbyImageData(

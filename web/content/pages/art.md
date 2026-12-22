@@ -149,16 +149,16 @@ images:
     year: 2023
     width: 10
     caption: shock
-    image: ../assets/nate3.2.png
+    image: ../assets/nate3.2.jpg
   - showCaption: true
     year: 2023
     width: 10
-    image: ../assets/theordinaryinstant.png
+    image: ../assets/theordinaryinstant.jpg
     caption: the ordinary instant
   - showCaption: true
     year: 2021
     width: 10
-    image: ../assets/1nate.png
+    image: ../assets/1nate.jpg
     caption: grief red
   - showCaption: true
     year: 2023
@@ -200,7 +200,7 @@ images:
     showCaption: true
     year: 2022
     width: 10
-  - image: ../assets/jaemiplastic_2022.png
+  - image: ../assets/jaemiplastic_2022.jpg
     caption: jaemi
     showCaption: true
     year: 2022

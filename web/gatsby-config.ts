@@ -38,10 +38,10 @@ const config: GatsbyConfig = {
       resolve: "gatsby-plugin-sharp",
       options: {
         defaults: {
-          formats: ["auto", "webp"], // avoid AVIF — it's 5-10x slower to encode
+          formats: ["auto"], // avoid AVIF — it's 5-10x slower to encode
           quality: 80,
-          breakpoints: [750, 1080, 1366, 1920],
-          placeholder: "blurred",
+          breakpoints: [750, 1440],
+          placeholder: "none",
         },
       },
     },

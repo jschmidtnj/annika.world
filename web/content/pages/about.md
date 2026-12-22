@@ -72,7 +72,7 @@ images:
     showCaption: false
     year: 2022
     width: 2.339750059
-  - image: ../assets/loopingtat.png
+  - image: ../assets/loopingtat.jpg
     caption: "  image 5"
     showCaption: false
     year: 2022
