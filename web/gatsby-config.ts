@@ -34,7 +34,17 @@ const config: GatsbyConfig = {
         icon: `${__dirname}/content/assets/icon.png`,
       },
     },
-    "gatsby-plugin-sharp",
+    {
+      resolve: "gatsby-plugin-sharp",
+      options: {
+        defaults: {
+          formats: ["auto", "webp"], // avoid AVIF — it's 5-10x slower to encode
+          quality: 80,
+          breakpoints: [750, 1080, 1366, 1920],
+          placeholder: "blurred",
+        },
+      },
+    },
     "gatsby-transformer-sharp",
     "gatsby-transformer-remark",
     "gatsby-plugin-image",
