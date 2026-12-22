@@ -109,3 +109,23 @@ export const createPages: GatsbyNode["createPages"] = async ({ graphql, actions 
     });
   });
 };
+
+export const createSchemaCustomization: GatsbyNode["createSchemaCustomization"] = ({ actions }) => {
+  actions.createTypes(`
+    type MarkdownRemarkFrontmatterImages {
+      image: File @fileByRelativePath
+    }
+    type MarkdownRemarkFrontmatterEcosystemsImages {
+      image: File @fileByRelativePath
+    }
+    type MarkdownRemarkFrontmatterProjectsImages {
+      image: File @fileByRelativePath
+    }
+    type MarkdownRemarkFrontmatterSeriesImages {
+      image: File @fileByRelativePath
+    }
+    type MarkdownRemarkFrontmatterYearsImages {
+      image: File @fileByRelativePath
+    }
+  `);
+};
