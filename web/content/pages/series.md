@@ -177,12 +177,12 @@ series:
       - isThumbnail: false
         column: 1
         image: ../assets/img_2633.jpg
-  - title: China
+  - title: Zhangjiajie Macaques
     date: 2026-01-01
     description: |-
       2026-ongoing. 
 
-      Chengdu, Zhangjiajie, and Chongqing, China.
+      Zhangjiajie, Hunan province, China.
     caption: China
     column: 3
     inPortfolio: true
