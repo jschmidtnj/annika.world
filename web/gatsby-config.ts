@@ -1,10 +1,12 @@
 // @ts-ignore
 import { config as dotenv } from "dotenv";
 import type { GatsbyConfig } from "gatsby";
+import adapter from "gatsby-adapter-netlify";
 
 dotenv();
 
 const config: GatsbyConfig = {
+  adapter: adapter(),
   siteMetadata: {
     title: "Annika World",
     siteUrl: "https://annika.world",
@@ -18,20 +20,6 @@ const config: GatsbyConfig = {
   graphqlTypegen: true,
   plugins: [
     {
-      resolve: 'gatsby-plugin-netlify',
-      options: {
-        headers: {
-          // Cache images for a week
-          '/*.jpg': [
-            'Cache-Control: public, max-age=604800'
-          ],
-          '/*.png': [
-            'Cache-Control: public, max-age=604800'
-          ]
-        }
-      }
-    },
-    {
       resolve: "gatsby-plugin-google-gtag",
       options: {
         trackingIds: [
@@ -44,12 +32,6 @@ const config: GatsbyConfig = {
       resolve: "gatsby-plugin-manifest",
       options: {
         icon: `${__dirname}/content/assets/icon.png`,
-      },
-    },
-    {
-      resolve: "gatsby-plugin-material-ui",
-      options: {
-        pathToEmotionCacheProps: "src/emotion-cache-props",
       },
     },
     "gatsby-plugin-sharp",
