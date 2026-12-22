@@ -1,6 +1,6 @@
 ---
 years:
-  - year: 2026
+  - year: 2027
     date: 2026-01-01
     description: A collection of works completed in 2026.
     caption: Year Series 2026
@@ -10,7 +10,7 @@ years:
         column: 1
       - image: ../assets/feb_2025_img4.jpg
         column: 1
-  - year: 2025
+  - year: 2026
     description: |-
       2024-ongoing
 
@@ -24,7 +24,7 @@ years:
       - image: ../assets/feb_2025_img15.jpg
         isThumbnail: false
         column: 2
-  - year: 2024
+  - year: 2025
     description: >-
       2024-2025
 
@@ -39,7 +39,7 @@ years:
         column: 1
       - image: ../assets/feb_2025_img1.jpg
         column: 2
-  - year: 2023
+  - year: 2024
     description: A collection of works completed in 2023.
     images:
       - image: ../assets/burntbrick_2020.jpg
