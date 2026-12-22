@@ -67,5 +67,17 @@ projects:
     description: Earth exploited, corrupted and degraded by humankind. Photography,
       video, painting, sculpture, textile.
     caption: Earth exploited, corrupted and degraded by humankind. Photography,
-      video, painting, sculpture, textile.
+      video, painting, sculpture, textile. 
+  - images:
+      - isThumbnail: false
+        image: ../assets/img_2225.jpg
+    title: Barendorfer
+    description: On stewardship of land, history, and community. A long-term project
+      based around my ancestral farming village in rural northern Germany, where
+      I now live part of the year. Photography, video, painting, sculpture,
+      textile.
+    caption: "On stewardship of land, history, and community. A long-term project
+      based around my ancestral farming village in rural northern Germany, where
+      I now live part of the year. Photography, video, painting, sculpture,
+      textile. "
 ---
