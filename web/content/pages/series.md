@@ -207,14 +207,14 @@ series:
         image: ../assets/img_4609.jpg
   - inPortfolio: false
     column: 2
-    title: Alentejo
+    title: Cascadia
     images:
       - isThumbnail: false
         column: 1
         image: ../assets/feb_2025_img21.jpg
     description: |-
-      2024
+      2025-ongoing
 
-      Alentejo, Portugal
-    caption: Alentejo, Portugal
+      Washington State
+    caption: Washington State, USA
 ---
