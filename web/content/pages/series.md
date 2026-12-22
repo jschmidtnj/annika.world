@@ -180,7 +180,7 @@ series:
   - title: Zhangjiajie Macaques
     date: 2026-01-01
     description: |-
-      2026-ongoing. 
+      2026
 
       Zhangjiajie, Hunan province, China.
     caption: China
