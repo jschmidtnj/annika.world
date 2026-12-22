@@ -60,4 +60,12 @@ projects:
       - image: ../assets/feb_2025_img4.jpg
         isThumbnail: false
         column: 1
+  - images:
+      - isThumbnail: false
+        image: ../assets/img_2225.jpg
+    title: Perverse Ecologies
+    description: Earth exploited, corrupted and degraded by humankind. Photography,
+      video, painting, sculpture, textile.
+    caption: Earth exploited, corrupted and degraded by humankind. Photography,
+      video, painting, sculpture, textile.
 ---
