@@ -183,9 +183,9 @@ series:
       2026
 
       Zhangjiajie, Hunan province, China.
-    caption: China
+    caption: "2026. Zhangjiajie, Hunan province, China. Canon R8. "
     column: 3
-    inPortfolio: true
+    inPortfolio: false
     images:
       - isThumbnail: false
         column: 1
