@@ -54,12 +54,8 @@ projects:
       digital manipulations, navigable by series. "
     column: 3
     images:
-      - image: ../assets/car.jpg
-        isThumbnail: true
-        column: 1
-      - image: ../assets/feb_2025_img4.jpg
-        isThumbnail: false
-        column: 1
+      - isThumbnail: true
+        image: ../assets/img_2444.jpg
   - images:
       - isThumbnail: false
         image: ../assets/img_2225.jpg
