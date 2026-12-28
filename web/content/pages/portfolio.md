@@ -92,7 +92,9 @@ years:
       - column: 4
         image: ../assets/img_2281.jpg
       - column: 1
-        image: ../assets/img_2569.jpg
+        image: ../assets/deathpowerscover.jpg
+      - column: 2
+        image: ../assets/img_4529.jpg
 projects:
   - title: Image Series
     description: Digital and analog photography, alternative process photography,
