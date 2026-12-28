@@ -31,12 +31,18 @@ years:
 
       I spent the fall and winter in the United States, travelling between the NYC metropolitan area, Vashon Island in the Puget Sound, and the high desert of Placitas, New Mexico. I made environmental and wildlife photographs, continued working with pencil, paint, and fiber, and experimented in 3D mediums including ceramics, bookbinding, and leatherwork.
     images:
-      - image: ../assets/img_2444.jpg
+      - image: ../assets/img_1602.jpg
         isThumbnail: true
         column: 1
-      - image: ../assets/feb_2025_img15.jpg
+      - image: ../assets/img_2661.jpg
         isThumbnail: false
         column: 2
+      - column: 1
+        image: ../assets/img_8688.jpg
+      - column: 1
+        image: ../assets/img_3693.jpg
+      - column: 3
+        image: ../assets/img_2225.jpg
   - year: 2025
     description: >-
       In the beginning of the year, after nearly a year of full-time travel, I
