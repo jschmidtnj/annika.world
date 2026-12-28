@@ -2,7 +2,9 @@
 years:
   - year: 2027
     date: 2026-01-01
-    description: A collection of works completed in 2026.
+    description: In the first half of the year, I had the opportunity to learn
+      darkroom skills, including black and white development and alternative
+      photography processes.
     caption: Year Series 2026
     column: 1
     images:
