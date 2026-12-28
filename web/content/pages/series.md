@@ -209,9 +209,18 @@ series:
     column: 2
     title: Cascadia
     images:
+      - isThumbnail: true
+        column: 1
+        image: ../assets/img_5190.jpg
+      - isThumbnail: false
+        column: 2
+        image: ../assets/img_4957.jpg
       - isThumbnail: false
         column: 1
-        image: ../assets/feb_2025_img21.jpg
+        image: ../assets/img_5368.jpg
+      - isThumbnail: false
+        column: 1
+        image: ../assets/img_5613.jpg
     description: |-
       2025-ongoing
 
