@@ -53,6 +53,10 @@ years:
 
       In the winter, I returned to the east coast en route to Asia, where I was heading for more long-term travel beginning in January of 2026. I spent the end of the year deep in research and development for two major long-term projects, *Barendorfer* and *Perverse Ecologies*.
     images:
+      - column: 1
+        image: ../assets/img_4144.jpg
+      - column: 3
+        image: ../assets/img_6366.jpeg
       - image: ../assets/img_5190.jpg
         column: 1
       - image: ../assets/img_5368.jpg
