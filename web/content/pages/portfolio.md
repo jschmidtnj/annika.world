@@ -83,10 +83,16 @@ years:
 
       After graduating in the spring of 2024, I left the country to learn more about regenerative farming practices by volunteering on organic farms in Europe and the Balkans. In this time I photographed human-animal and human-environment relationships, notably documenting the transformation of Valbona Valley in the Albanian Alps due to tourism, and the grit and beauty of sheep farming in the Alantejo region of Portugal. I also visited my ancestral village in rural northern Germany, where I made photographs. Experiments in ecological art, digital abstraction, and electronic music complimented my imagemaking and visual arts work.
     images:
-      - image: ../assets/burntbrick_2020.jpg
-        column: 1
-      - image: ../assets/feb_2025_img3.jpg
-        column: 2
+      - column: 1
+        image: ../assets/img_4478.jpeg
+      - column: 2
+        image: ../assets/img_3448.jpeg
+      - column: 3
+        image: ../assets/img_2444.jpg
+      - column: 4
+        image: ../assets/img_2281.jpg
+      - column: 1
+        image: ../assets/img_2569.jpg
 projects:
   - title: Image Series
     description: Digital and analog photography, alternative process photography,
