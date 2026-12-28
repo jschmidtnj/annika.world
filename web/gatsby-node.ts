@@ -114,18 +114,23 @@ export const createSchemaCustomization: GatsbyNode["createSchemaCustomization"] 
   actions.createTypes(`
     type MarkdownRemarkFrontmatterImages {
       image: File @fileByRelativePath
+      column: Int
     }
     type MarkdownRemarkFrontmatterEcosystemsImages {
       image: File @fileByRelativePath
+      column: Int
     }
     type MarkdownRemarkFrontmatterProjectsImages {
       image: File @fileByRelativePath
+      column: Int
     }
     type MarkdownRemarkFrontmatterSeriesImages {
       image: File @fileByRelativePath
+      column: Int
     }
     type MarkdownRemarkFrontmatterYearsImages {
       image: File @fileByRelativePath
+      column: Int
     }
   `);
 };
