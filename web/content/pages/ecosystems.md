@@ -39,4 +39,15 @@ ecosystems:
       - image: ../assets/feb_2025_img11.jpg
         isThumbnail: false
         column: 1
+  - column: 1
+    images:
+      - isThumbnail: false
+        column: 1
+        image: ../assets/1nate.jpg
+    title: Plastics in Puget Sound
+    caption: plastics in puget sound
+    description: |-
+      2025-ongoing
+
+      Vashon, Washington State, USA
 ---
