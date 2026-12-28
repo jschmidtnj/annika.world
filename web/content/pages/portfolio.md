@@ -11,12 +11,23 @@ years:
       - image: ../assets/feb_2025_img4.jpg
         column: 1
   - year: 2026
-    description: |-
-      2024-ongoing
+    description: >-
+      In 2026 I made 50,000 photographs. I spent the first four months of the
+      year travelling through Thailand, Malaysia, Singapore, Vietnam, and China.
+      I tried my hand at street photography and portraiture while exploring new
+      cities, and I found myself returning over and over again to a few core
+      themes: human-animal relationships, discard studies, and death rituals. A
+      highlight was photographing the macaques of Zhangjiajie National Forest
+      Park in Hunan province, China. 
 
-      Albania
 
-      Horses, cows, and dogs free roaming Valbona Valley in the Albanian Alps.
+      I returned to Germany for the summer and early fall, to restore my Opa’s farmhouse and the surrounding land and to work on my long-term photography and multimedia project *Barendorfer*. I took walks through the vast cropfields surrounding my village every evening after my long days of manual work. Bordering these synthetic monoculture tracts, situated between field and road, was a vibrant border of wildflowers, bugs, birds, and small animals. In these overlooked strips of unsowed, unsprayed soil and irrigation channels, biodiversity flourished. The relative deadness of the monoculture fields, in contrast to the wild abundance of their fringe ecosystems, underlined a core irony: human efforts to cultivate the land were utterly depleting it. And these fields remained mostly deserted, except for the few days of the year that a tractor drove through, dragging a pesticide sprayer behind it. The mechanization of agriculture became a potent symbol for the estrangement of farmers from the soil—and people from their food—under modern food systems. 
+
+
+      My creative practice evolved alongside my restoration work and my witness to the variability of life in the land around me. During these months I read Peter Kropotkin, Catherine Liu, Murray Bookchin, and Ursula K. Le Guin. In addition to making photographs I worked with paint, pencil, and fiber. 
+
+
+      I spent the fall and winter in the United States, travelling between the NYC metropolitan area, Vashon Island in the Puget Sound, and the high desert of Placitas, New Mexico. I made environmental and wildlife photographs, continued working with pencil, paint, and fiber, and experimented in 3D mediums including ceramics, bookbinding, and leatherwork.
     images:
       - image: ../assets/img_2444.jpg
         isThumbnail: true
